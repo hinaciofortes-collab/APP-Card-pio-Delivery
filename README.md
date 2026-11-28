@@ -2958,3 +2958,14 @@ Entregar:
 - Pronto para Evolution API e futura Meta Cloud API
 
 
+Interações com o Lovable:
+
+> Crie uma estrutura base completa de uma aplicação SaaS de Cardápio Digital para Delivery
+
+> Crie um (CARDÁPIO DIGITAL + CHECKOUT + EXPERI~ENCIA DO CLIENTE)
+
+> Resultado Final no LOVABLE:
+
+> Upload do Print da Imagem do APP de Delivery de PIZZAS:
+
+> 

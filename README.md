@@ -2964,6 +2964,16 @@ Interações com o Lovable: https://pedido-perfeito-order-orbit.lovable.app/
 
 > Crie um (CARDÁPIO DIGITAL + CHECKOUT + EXPERI~ENCIA DO CLIENTE)
 
+> Adicione um segredo de webhook seguro e configure os callbacks de status de entrega da Evolution API, para que eu possa acompanhar quando as mensagens de WhatsApp chegam aos clientes.
+
+> Adicionar suporte a modelos de metadados
+
+> Adicione uma funcionalidade no aplicativo que permita aos administradores inserir o nome de um modelo da Meta e detalhes de um pedido de exemplo; o sistema utilizará um modelo para verificar se os espaços reservados (placeholders) correspondem e sugerir correções por meio do AI Gateway.
+
+> Crie uma conta admin real no Supabase e abra o /admin para confirmar as telas de produtos, pedidos e notificações.
+
+> Testar fluxos de notificação
+
 > 
 
 > Resultado Final no LOVABLE:

@@ -2982,6 +2982,321 @@ Interações com o Lovable: https://pedido-perfeito-order-orbit.lovable.app/
 > <img width="1294" height="599" alt="img 2" src="https://github.com/user-attachments/assets/15e2c7b5-cc4f-4722-9c3e-5c7ea76cb7cb" />
 ><img width="1272" height="592" alt="img 3" src="https://github.com/user-attachments/assets/05b552c7-f186-418e-8a34-c827ff151197" />
 
+# 🍕 Cardápio Digital para Delivery
+
+Sistema web de gerenciamento de pedidos para pizzarias e pequenos restaurantes, composto por uma área pública para clientes realizarem pedidos e uma área administrativa para controle operacional, gestão de entregas, acompanhamento de pedidos e análise de resultados.
+
+## 🚀 Funcionalidades
+
+### 👨‍🍳 Área do Cliente
+
+#### 📋 Cardápio Digital
+- Visualização dos produtos disponíveis.
+- Busca por nome, ingredientes ou descrição.
+- Exibição de:
+  - Foto do produto
+  - Nome
+  - Descrição
+  - Preço
+- Interface responsiva para desktop e dispositivos móveis.
+
+#### ➕ Personalização de Produtos
+- Seleção de adicionais vinculados ao produto.
+- Cálculo automático do valor conforme os itens selecionados.
+- Controle de quantidade por produto.
+
+#### 🛒 Carrinho de Compras
+- Adicionar e remover produtos.
+- Alterar quantidades.
+- Cálculo automático de subtotal.
+- Persistência do carrinho durante a navegação.
+
+#### 👤 Cadastro do Cliente
+Cadastro obrigatório para finalização dos pedidos contendo:
+
+- Nome completo
+- E-mail
+- Telefone celular
+- CEP
+
+Validações implementadas:
+
+- Nome somente com letras e espaços.
+- Telefone com 11 dígitos.
+- CEP com 8 dígitos.
+- E-mail com formato válido.
+
+#### 🚚 Entrega e Frete
+- Validação automática da área de atendimento através do CEP.
+- Cálculo automático do frete.
+- Suporte a frete grátis.
+- Bloqueio de pedidos fora da área de entrega.
+
+#### 💳 Formas de Pagamento
+- PIX
+- Cartão de Crédito
+- Cartão de Débito
+
+#### 📦 Acompanhamento de Pedido
+Visualização do status do pedido em tempo real:
+
+- Novo Pedido
+- Aprovado
+- Em Preparo
+- Saiu para Entrega
+- Entregue
+- Cancelado
+
+Além disso, o cliente pode consultar o histórico completo de movimentação do pedido.
+
+---
+
+## 👨‍💼 Área Administrativa
+
+### 📊 Dashboard Operacional
+Painel com informações em tempo real:
+
+- Pedidos do dia
+- Pedidos pendentes
+- Pedidos em preparo
+- Pedidos entregues
+- Pedidos cancelados
+- Faturamento diário
+- Ticket médio
+- Últimos pedidos recebidos
+
+---
+
+### 🍕 Gestão de Produtos
+
+Cadastro e gerenciamento de produtos:
+
+- Nome
+- Descrição
+- Preço
+- Imagem
+- Status ativo/inativo
+
+Funcionalidades:
+
+- Criar produto
+- Editar produto
+- Desativar produto
+- Soft Delete
+- Upload de imagens
+
+---
+
+### ➕ Gestão de Adicionais
+
+Cadastro de complementos para os produtos:
+
+Exemplos:
+
+- Catupiry
+- Cheddar
+- Bacon
+- Queijo Extra
+- Borda Recheada
+
+Funcionalidades:
+
+- Cadastro de adicionais
+- Edição de adicionais
+- Ativação e desativação
+- Associação entre produtos e adicionais
+
+---
+
+### 📦 Gestão de Pedidos
+
+Controle completo dos pedidos realizados.
+
+Filtros disponíveis:
+
+- Número do pedido
+- Cliente
+- Telefone
+- Data
+- Status
+- Forma de pagamento
+
+Cada pedido apresenta:
+
+- Dados do cliente
+- Itens do pedido
+- Adicionais selecionados
+- Valor total
+- Forma de pagamento
+- Histórico de movimentações
+
+---
+
+## 📌 Kanban Operacional
+
+Painel visual para gerenciamento do fluxo de produção e entrega.
+
+### Etapas
+
+- Novo Pedido
+- Aprovado
+- Em Preparo
+- Saiu para Entrega
+- Entregue
+- Cancelado
+
+### Recursos
+
+- Drag and Drop
+- Atualização em tempo real
+- Contadores por etapa
+- Valor financeiro por coluna
+- Controle de SLA operacional
+- Histórico de movimentação completo
+
+---
+
+## 🚚 Configuração de Delivery
+
+Configurações centralizadas da operação logística:
+
+- CEP da loja
+- Faixa de CEP atendida
+- Valor de frete
+- Frete grátis
+
+---
+
+## 👥 Gestão de Clientes
+
+Consulta e análise dos clientes cadastrados:
+
+- Dados cadastrais
+- Quantidade de pedidos
+- Valor total comprado
+- Ticket médio
+- Última compra realizada
+
+---
+
+## 📈 Relatórios e Analytics
+
+### Indicadores Financeiros
+
+- Faturamento
+- Ticket médio
+- Receita de frete
+- Taxa de cancelamento
+
+### Indicadores Operacionais
+
+- Tempo médio de aprovação
+- Tempo médio de preparo
+- Tempo médio de entrega
+- Tempo médio total do pedido
+
+### Rankings
+
+#### Produtos Mais Vendidos
+- Quantidade vendida
+- Receita gerada
+
+#### Adicionais Mais Vendidos
+- Quantidade vendida
+- Receita gerada
+
+#### Melhores Clientes
+- Quantidade de pedidos
+- Total gasto
+- Ticket médio
+
+### Exportação
+
+- Excel (.xlsx)
+- CSV
+
+---
+
+## 💬 Integração WhatsApp
+
+Automação de comunicação com clientes.
+
+Mensagens automáticas para:
+
+- Pedido aprovado
+- Pedido em preparo
+- Pedido saiu para entrega
+- Pedido entregue
+- Pedido cancelado
+
+### Recursos
+
+- Templates personalizáveis
+- Logs de envio
+- Reenvio manual
+- Controle de falhas
+- Histórico de notificações
+- Integração preparada para Evolution API
+- Arquitetura compatível com Meta Cloud API
+
+---
+
+## 🔐 Segurança
+
+### Autenticação
+- Supabase Authentication
+- Controle de perfis ADMIN e CLIENTE
+
+### Controle de Acesso
+- Row Level Security (RLS)
+- Proteção de rotas administrativas
+
+### Auditoria
+Registro completo de:
+
+- Alterações de produtos
+- Alterações de pedidos
+- Configurações do sistema
+- Integrações
+- Notificações
+
+### Histórico de Status
+Todas as mudanças de status dos pedidos são registradas para rastreabilidade e geração de métricas operacionais.
+
+---
+
+## 🛠️ Stack Tecnológica
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- TailwindCSS
+- shadcn/ui
+- React Query
+- React Hook Form
+- Zod
+
+### Backend
+- Supabase
+- PostgreSQL
+- Row Level Security (RLS)
+- Supabase Realtime
+- Supabase Storage
+- Edge Functions
+
+### Integrações
+- Evolution API (WhatsApp)
+- Exportação Excel e CSV
+
+---
+
+## 🎯 Objetivo do Projeto
+
+Fornecer uma solução moderna para gestão de delivery, permitindo que estabelecimentos realizem vendas online, acompanhem pedidos em tempo real, automatizem comunicações com clientes e obtenham indicadores operacionais para tomada de decisão.
+
+
+
 
 
 
